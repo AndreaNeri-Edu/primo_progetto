@@ -1,6 +1,7 @@
 from django.http import HttpResponse
 from django.shortcuts import render
 from .forms import FormContatto
+from .models import Contatto
 
 # Create your views here.
 def index(request):
@@ -30,3 +31,14 @@ def contatto(request):
 
     context = {"form": form}
     return render(request, "forms_app/contatto.html", context)
+
+def lista_contatti(request, contatto_id=None):
+    if contatto_id is None:
+        contatti = Contatto.objects.all()
+    else:
+        contatti = Contatto.objects.filter(id=contatto_id)
+    context = {
+        'contatti': contatti,
+        'filtrata_per_contatto': contatto_id is not None,
+    }
+    return render(request, "forms_app/lista_contatti.html", context)
