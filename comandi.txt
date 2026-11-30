@@ -1,0 +1,105 @@
+DJANGO
+======
+
+AMBIENTE PYTHON
+Se vuoi attivare l'ambiente virtuale:
+    cd env\Scripts\Activate oppure attiva
+
+Se vuoi installare Django:
+    py -m pip install Django
+
+
+SERVER E APP
+Se vuoi avviare il sito in locale:
+    python manage.py runserver oppure run
+
+Se vuoi creare una nuova app:
+    python manage.py startapp nome_app
+
+
+DATABASE E MIGRAZIONI
+Dopo aver modificato i modelli, crea i file di migrazione:
+    python manage.py makemigrations
+
+Per applicare le modifiche al database:
+    python manage.py migrate
+
+Per controllare lo stato delle migrazioni:
+    python manage.py showmigrations
+
+
+UTENTE AMMINISTRATORE
+Se vuoi creare un utente per accedere all'area admin:
+    python manage.py createsuperuser
+
+
+GIT
+===
+
+INIZIALIZZARE E COLLEGARE IL PROGETTO
+Da usare una volta sola per creare un repository Git:
+    git init
+
+Per collegare il progetto a GitHub (inserisci l'URL):
+    git remote add origin https...
+
+
+CONTROLLARE E SALVARE LE MODIFICHE
+Per vedere quali file sono cambiati:
+    git status
+
+Per aggiungere un singolo file alla prossima registrazione:
+    git add nome_file.py
+
+Per aggiungere tutte le modifiche:
+    git add .
+
+Per registrare le modifiche con un messaggio:
+    git commit -m "Descrizione delle modifiche"
+
+
+CRONOLOGIA
+Per vedere i commit recenti:
+    git log -5 --oneline
+
+Per vedere tutta la cronologia in forma compatta:
+    git log --oneline
+
+Per vedere cronologia e branch come un grafo:
+    git log --oneline --graph --decorate --all
+
+
+AGGIORNARE E PUBBLICARE
+Per controllare gli aggiornamenti remoti senza integrarli:
+    git fetch
+
+Per scaricare e integrare gli aggiornamenti del branch corrente:
+    git pull
+
+Primo invio del branch main al repository remoto:
+    git push -u origin main
+
+Invii successivi:
+    git push
+
+Se il branch principale si chiama master, usa master al posto di main.
+
+
+BRANCH (RAMI DI LAVORO)
+Per vedere i branch locali:
+    git branch
+
+Per creare un branch:
+    git branch nome-branch
+
+Per creare un branch e spostarti subito su di esso:
+    git switch -c nome-branch
+
+Per spostarti su un branch esistente:
+    git switch main
+
+Per integrare un branch in quello corrente:
+    git merge nome-branch
+
+Per pubblicare un nuovo branch su GitHub:
+    git push -u origin nome-branch
