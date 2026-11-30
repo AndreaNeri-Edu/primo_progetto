@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block title %}{{ block.super }} | Index Contatti{% endblock title %}
+
+{% block content %}
+    <ol>
+        <li><a href="{% url 'index_root' %}">Index Root</a></li>
+        <li><a href="{% url 'forms_app:contatto' %}">Form Contatti</a></li>
+        <li><a href="{% url 'forms_app:lista_contatti' %}">Lista Contatti</a></li>
+    </ol>
+{% endblock content %}
