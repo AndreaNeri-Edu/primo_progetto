@@ -24,5 +24,6 @@ urlpatterns = [
     path('seconda_app/',include("seconda_app.urls",namespace="seconda_app")),
     path('news/',include("news.urls",namespace="news")),
     path('prova_pratica_1_B/',include("prova_pratica_1_B.urls",namespace="prova_pratica_1_B")),
+    path('forms_app/',include("forms_app.urls",namespace="forms_app")),
     path('', index_root, name='index_root'),
 ]
