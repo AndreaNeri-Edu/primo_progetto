@@ -103,3 +103,9 @@ Per integrare un branch in quello corrente:
 
 Per pubblicare un nuovo branch su GitHub:
     git push -u origin nome-branch
+
+
+
+APP Esterne Installate
+- pip install django-crispy-forms
+- pip install crispy-bootstrap4
